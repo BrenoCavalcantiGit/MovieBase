@@ -27,14 +27,31 @@ python -m pytest
 
 ```
 MovieBase/
-  main.py
-  filmes/
-    armazenamento.py
-    catalogo.py
-    estatisticas.py
-    menu.py
-  tests/
-    test_catalogo.py
-  fundamentos/
-```
-
+│
+├── main.py
+│
+├── files/
+│   ├── __init__.py
+│   ├── armazenamento.py
+│   ├── catalogo.py
+│   ├── estatisticas.py
+│   └── menu.py
+│
+├── fundamentos/
+│   ├── fase_01_ficha.py
+│   ├── fase_02_status.py
+│   ├── fase_03_notas.py
+│   ├── fase_04_busca.py
+│   ├── fase_05_funcoes.py
+│   ├── fase_06_dicionarios.py
+│   ├── fase_07_textos_datas.py
+│   ├── fase_08_json.py
+│   ├── fase_09_erros.py
+│   ├── fase_10_menu.py
+│   └── test_fase_11_media.py
+│
+├── tests/
+│   └── test_catalogo.py
+│
+├── .gitignore
+└── README.md
