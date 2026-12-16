@@ -1,4 +1,4 @@
-# filmes-cli
+# MovieBase
 
 Programa de terminal em Python para registrar os filmes que você assistiu, buscar na coleção e ver estatísticas.
 
@@ -26,7 +26,7 @@ python -m pytest
 ## Estrutura
 
 ```
-filmes-cli/
+MovieBase/
   main.py
   filmes/
     armazenamento.py
@@ -35,6 +35,6 @@ filmes-cli/
     menu.py
   tests/
     test_catalogo.py
-  exercicios/
+  fundamentos/
 ```
 
